@@ -12,3 +12,4 @@
 
 ## JavaScript
 * [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS)
+* [YOU MIGHT NOT NEED JQUERY](http://youmightnotneedjquery.com/)
