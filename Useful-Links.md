@@ -2,9 +2,14 @@
 
 * [Вло­жен­ные ссыл­ки](http://kizu.ru/fun/nested-links/)
 * [Extending the Color Cascade with the CSS currentColor Variable](https://blogs.adobe.com/creativecloud/extending-the-color-cascade-with-the-css-currentcolor-variable/)
-
+* [Что поправить в верстке перед выпуском в продакшн?](https://habrahabr.ru/post/319664/)
+* [Генератор анімацій](http://waitanimate.wstone.io/#!/)
+* [How to Build Responsive Images with srcset](https://www.sitepoint.com/how-to-build-responsive-images-with-srcset/)
+### SASS
+* [Modular CSS with Sass & BEM](http://mathayward.com/modular-css-with-sass-and-bem/)
 ### BEM
 * [Как работать с CSS-препроцессорами и БЭМ](http://nicothin.github.io/idiomatic-pre-CSS/)
+
 
 
 ## JavaScript
