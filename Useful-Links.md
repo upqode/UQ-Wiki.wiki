@@ -10,6 +10,5 @@
 ### BEM
 * [Как работать с CSS-препроцессорами и БЭМ](http://nicothin.github.io/idiomatic-pre-CSS/)
 
-
-
 ## JavaScript
+* [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS)
