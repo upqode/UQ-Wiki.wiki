@@ -11,6 +11,9 @@
 * [Modular CSS with Sass & BEM](http://mathayward.com/modular-css-with-sass-and-bem/)
 ### BEM
 * [Как работать с CSS-препроцессорами и БЭМ](http://nicothin.github.io/idiomatic-pre-CSS/)
+### BUGS FIX :bug:
+#### iOS
+* [iOS 'Sticky Hover' Fix - Demos for iPad/ iPhone](http://fofwebdesign.co.uk/template/_testing/ios-sticky-hover-fix.htm)
 
 ## JavaScript
 * [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS) :point_left:
