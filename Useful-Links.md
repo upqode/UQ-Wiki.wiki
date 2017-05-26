@@ -1,3 +1,4 @@
+:point_left: - Recommended
 ## HTML/CSS
 
 * [Вло­жен­ные ссыл­ки](http://kizu.ru/fun/nested-links/)
@@ -5,6 +6,7 @@
 * [Что поправить в верстке перед выпуском в продакшн?](https://habrahabr.ru/post/319664/)
 * [Генератор анімацій](http://waitanimate.wstone.io/#!/)
 * [How to Build Responsive Images with srcset](https://www.sitepoint.com/how-to-build-responsive-images-with-srcset/)
+* [Архитектура CSS](https://web-standards.ru/articles/css-architecture/)
 ### SASS
 * [Modular CSS with Sass & BEM](http://mathayward.com/modular-css-with-sass-and-bem/)
 ### BEM
