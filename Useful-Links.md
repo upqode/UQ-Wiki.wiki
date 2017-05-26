@@ -3,7 +3,7 @@
 
 * [Вло­жен­ные ссыл­ки](http://kizu.ru/fun/nested-links/)
 * [Extending the Color Cascade with the CSS currentColor Variable](https://blogs.adobe.com/creativecloud/extending-the-color-cascade-with-the-css-currentcolor-variable/)
-* [Что поправить в верстке перед выпуском в продакшн?](https://habrahabr.ru/post/319664/)
+* [Что поправить в верстке перед выпуском в продакшн?](https://habrahabr.ru/post/319664/):point_left:
 * [Генератор анімацій](http://waitanimate.wstone.io/#!/)
 * [How to Build Responsive Images with srcset](https://www.sitepoint.com/how-to-build-responsive-images-with-srcset/)
 * [Архитектура CSS](https://web-standards.ru/articles/css-architecture/) :point_left:
@@ -13,5 +13,5 @@
 * [Как работать с CSS-препроцессорами и БЭМ](http://nicothin.github.io/idiomatic-pre-CSS/)
 
 ## JavaScript
-* [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS)
+* [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS):point_left:
 * [YOU MIGHT NOT NEED JQUERY](http://youmightnotneedjquery.com/)
