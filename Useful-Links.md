@@ -7,6 +7,7 @@
 * [Генератор анімацій](http://waitanimate.wstone.io/#!/)
 * [How to Build Responsive Images with srcset](https://www.sitepoint.com/how-to-build-responsive-images-with-srcset/)
 * [Архитектура CSS](https://web-standards.ru/articles/css-architecture/) :point_left:
+* [Handling z-index](https://css-tricks.com/handling-z-index/)
 ### SASS
 * [Modular CSS with Sass & BEM](http://mathayward.com/modular-css-with-sass-and-bem/)
 ### BEM
