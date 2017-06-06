@@ -19,3 +19,6 @@
 ## JavaScript
 * [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS) :point_left:
 * [YOU MIGHT NOT NEED JQUERY](http://youmightnotneedjquery.com/)
+
+## Instruments
+* [Color name generator(useful for variables)](http://chir.ag/projects/name-that-color/)
