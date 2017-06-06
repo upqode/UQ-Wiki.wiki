@@ -22,3 +22,4 @@
 
 ## Instruments
 * [Color name generator(useful for variables)](http://chir.ag/projects/name-that-color/)
+* [Color Relationship Function Generator Thing](http://ethanmuller.github.io/sass-color-function-generator-thing/) - cool for color schemes
