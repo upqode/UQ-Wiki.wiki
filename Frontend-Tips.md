@@ -14,7 +14,7 @@
 ## JS
 * Не можна прописувати шлях до картинок в js (всі шляхи до ресурсів повинен формувати backend)
 * При розробці старайтесь використовувати не мініфіковані версії бібліотекі мініфікувати їх вже на стадії продакшена
-* Уникати використання jQuery методів click(), hover(), load() і т.д., замість них використовувати метод .on() [Understanding Delegated JavaScript Events](https://codepen.io/32bitkid/post/understanding-delegated-javascript-events)
+* Уникати використання jQuery методів `click(), hover(), load()` і т.д., замість них використовувати метод `.on()` [Understanding Delegated JavaScript Events](https://codepen.io/32bitkid/post/understanding-delegated-javascript-events)
 ## WP
 * Віджети потрібно модифікувати всередині врапера з класом `.widget`
 * `header` не повинен бути всередині банерів
