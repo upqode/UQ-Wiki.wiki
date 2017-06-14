@@ -1,6 +1,8 @@
 ## HTML
 * При завантаженні шрифтів з Google Fonts, робити це одним запитом
-`<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600|Roboto:400,500" rel="stylesheet">`
+``` html
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600|Roboto:400,500" rel="stylesheet">
+```
 * Для IE9+ достатньо використання `.woff` і `.woff2` форматів для шрифтів (не потрібно підтягувати `.ttf`, `.svg` і т.д.)
 
 ## CSS
