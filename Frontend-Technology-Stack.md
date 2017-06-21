@@ -8,7 +8,7 @@
 ## JavaScript
 ### Libs: 
 * JQuery(latest) (for WP jq v1.12.4, jq migrate v1.4.1) 
-* underscore(latest)
+* [Lodash](https://lodash.com/) (latest)
 ### Plugins: 
 * Masonry Grid Layout: [Isotope](https://isotope.metafizzy.co/), if you don't need filters [Masonry _(build in WP)_](https://masonry.desandro.com/)
 * Slider (Carousel): [Swiper](http://idangero.us/swiper/)
