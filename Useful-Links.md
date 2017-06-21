@@ -1,6 +1,7 @@
 :point_left: - Recommended
 ## HTML/CSS
 
+* [How to Modularize HTML Using Template Engines and Gulp](https://zellwk.com/blog/nunjucks-with-gulp/) :point_left:
 * [Вло­жен­ные ссыл­ки](http://kizu.ru/fun/nested-links/)
 * [Extending the Color Cascade with the CSS currentColor Variable](https://blogs.adobe.com/creativecloud/extending-the-color-cascade-with-the-css-currentcolor-variable/)
 * [Что поправить в верстке перед выпуском в продакшн?](https://habrahabr.ru/post/319664/) :point_left:
