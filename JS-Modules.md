@@ -106,28 +106,27 @@
 
 ## Set image to background _[deprecated, use `object-fit` property with polyfill]_
 ``` javascript
-// --== IMAGE TO BACKGROUND ==--
-// Module Name: Sticky Header
-// Description: set src from <img> tag to parent background-image css property
+  // --== IMAGE TO BACKGROUND ==--
+  // Module Name: Sticky Header
+  // Description: set src from <img> tag to parent background-image css property
 
-function changeImgToBg( imgSel, parentSel){
+  function changeImgToBg(imgSel, parentSel) {
+    if (!imgSel) {
+      console.info('no img selector');
+      return;
+    }
 
-  if (!imgSel) {
-    console.info('no img selector');
-    return false;
+    var $parent;
+    var _this;
+
+    $(imgSel).each(function () {
+      _this = $(this);
+      $parent = _this.closest( parentSel );
+      $parent = $parent.length ? $parent : _this.parent();
+      $parent.css( 'background-image', 'url(' + this.src + ')' );
+      _this.hide();
+    });
   }
 
-  var $parent, _this;
-
-  $(imgSel).each(function(){
-    _this = $(this);
-    $parent = _this.closest( parentSel );
-    $parent = $parent.length ? $parent : _this.parent();
-    $parent.css( 'background-image' , 'url(' + this.src + ')' );
-    _this.hide()
-  });
-
-}
-
-changeImgToBg('.js-bg');
+  changeImgToBg('.js-bg');
 ```
