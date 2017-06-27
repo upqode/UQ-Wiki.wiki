@@ -33,7 +33,8 @@
   }
 ```
 
-## Sticky Header _[deprecated, use `position: sticky` with polyfill]_
+## Sticky Header 
+#### :heavy_exclamation_mark: [deprecated, use `position: sticky` with [polyfill](https://github.com/wilddeer/stickyfill)]
 ``` javascript
   // --== STICKY HEADER ==--
   // Module Name: Sticky Header
@@ -104,7 +105,8 @@
   };
 ```
 
-## Set image to background _[deprecated, use `object-fit` property with polyfill]_
+## Set image to background 
+#### :heavy_exclamation_mark: [deprecated, use `object-fit` property with [polyfill](https://github.com/bfred-it/object-fit-images)]
 ``` javascript
   // --== IMAGE TO BACKGROUND ==--
   // Module Name: Sticky Header
