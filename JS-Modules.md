@@ -32,3 +32,74 @@
     }
   }
 ```
+
+## Sticky Header [deprecated, use position: sticky with polyfill]
+``` javascript
+  // --== STICKY HEADER ==--
+  // Module Name: Sticky Header
+  // Description: make header sticky on scroll
+  // Dependencies: $WIN
+
+  var stickyHeader = {
+    _elems: {
+      $stickyHeader: $('.js-sticky-header'),
+      $stickyHeaderOffset: null
+    },
+    _isHeaderStatic: true,
+    init: function() {
+      if (!this._elems.$stickyHeader.length) { return; }
+      this._checkHeaderPositionPropery();
+
+      if (this._isHeaderStatic) {
+        // create offset element for static header
+        var stickyHeaderOffset = document.createElement('div');
+        stickyHeaderOffset.className = 'js-sticky-header-wrap';
+        // wrap header to new container
+        this._elems.$stickyHeaderOffset = this._elems.$stickyHeader.wrap(stickyHeaderOffset).parent();
+        this._setHeaderOffset();
+      }
+      this._elems.$stickyHeader.addClass('main-header--sticky');
+      if (this._isHeaderStatic) {
+        this._onScroll(null, 200);
+      } else {
+        this._onScroll('main-header--solid', 200);
+      }
+    },
+    update: function() {
+      this._setHeaderOffset();
+    },
+    _setHeaderOffset: function() {
+      if (this._isHeaderStatic) {
+        this._elems.$stickyHeaderOffset.height(this._elems.$stickyHeader.height() + 'px');
+      }
+    },
+    _checkHeaderPositionPropery: function() {
+      var _posProp = this._elems.$stickyHeader.css('position');
+      if (_posProp === 'absolute' || _posProp === 'fixed') {
+        this._isHeaderStatic = false;
+      };
+    },
+    _onScroll: function(addClasses, topOffset) {
+      /**
+       * adding class to header on scroll
+       * @param  {String} addClasses  [Addition classes that need to be added to header (default is 'scrolled')]
+       * @param  {Number} topOffset   [Offset from top to add class (default is 0)]
+       */
+      var _this = this;
+      var classes = 'scrolled ' + addClasses;
+      var topOffset = topOffset || 0;
+      function _scrollFunction() {
+        var headerTopOffset = _this._elems.$stickyHeader.offset().top;
+        if ($WIN.scrollTop() >= headerTopOffset && $WIN.scrollTop() >= topOffset) {
+          _this._elems.$stickyHeader.addClass(classes);
+        } else {
+          _this._elems.$stickyHeader.removeClass(classes);
+        }
+      }
+      _scrollFunction();
+      $WIN.on('scroll', function() {
+        _scrollFunction();
+      });
+    }
+  };
+```
