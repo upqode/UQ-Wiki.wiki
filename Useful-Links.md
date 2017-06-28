@@ -21,6 +21,8 @@
 * [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS) :point_left:
 * [YOU MIGHT NOT NEED JQUERY](http://youmightnotneedjquery.com/)
 
+## Git
+
 ## Instruments
 * [Default project template](https://github.com/upqode/UpQode-Snippets/tree/master/default-project-template) :point_left:
 * [Color name generator(useful for variables)](http://chir.ag/projects/name-that-color/)
