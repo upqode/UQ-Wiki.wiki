@@ -22,6 +22,7 @@
 * [YOU MIGHT NOT NEED JQUERY](http://youmightnotneedjquery.com/)
 
 ## Git
+* [A interactive Git visualization tool to educate and challenge!](http://learngitbranching.js.org/)
 
 ## Instruments
 * [Default project template](https://github.com/upqode/UpQode-Snippets/tree/master/default-project-template) :point_left:
