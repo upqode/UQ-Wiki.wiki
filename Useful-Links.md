@@ -10,6 +10,7 @@
 * [Архитектура CSS](https://web-standards.ru/articles/css-architecture/) :point_left:
 * [Handling z-index](https://css-tricks.com/handling-z-index/)
 * [Using @font-face](https://css-tricks.com/snippets/css/using-font-face/)
+* [Please Stop “Fixing” Font Smoothing](http://usabilitypost.com/2012/11/05/stop-fixing-font-smoothing/)
 
 ### SASS
 * [Modular CSS with Sass & BEM](http://mathayward.com/modular-css-with-sass-and-bem/)
