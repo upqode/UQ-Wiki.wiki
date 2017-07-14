@@ -1,6 +1,6 @@
 ## Code style guide
 All linters npm packages and their dependencies need to be addeed to devDependencies `package.json` file in project
-**You can find config files in default **
+**You can find config files in default template**
 
 ### JavaScript 
 Based on [Airbnb code style](https://github.com/airbnb/javascript)
