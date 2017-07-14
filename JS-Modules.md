@@ -1,4 +1,4 @@
-## Fullscreen Height
+## Fullscreen Height (100vh js fallback)
 https://gist.github.com/upqode/36f37a99cb868ca7f4af4c9a4dbda245
 
 ## Sticky Header 
