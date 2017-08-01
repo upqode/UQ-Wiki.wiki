@@ -25,5 +25,4 @@
 :book: [Understanding Delegated JavaScript Events](https://codepen.io/32bitkid/post/understanding-delegated-javascript-events)
 ## WP
 * Віджети можна модифікувати всередині врапера з класом `.widget`
-* `header` не повинен бути всередині банерів
-* При верстці під WP, 
+* При верстці під WP, `header` не повинен бути всередині банерів
